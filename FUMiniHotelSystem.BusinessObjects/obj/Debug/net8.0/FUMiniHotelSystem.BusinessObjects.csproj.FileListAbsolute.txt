@@ -1,0 +1,11 @@
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\bin\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.deps.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\bin\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\bin\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.AssemblyInfoInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.AssemblyInfo.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.csproj.CoreCompileInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\refint\FUMiniHotelSystem.BusinessObjects.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.BusinessObjects\obj\Debug\net8.0\ref\FUMiniHotelSystem.BusinessObjects.dll

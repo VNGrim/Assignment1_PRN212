@@ -1,0 +1,40 @@
+<Window x:Class="DoDinhVanWPF.Views.CustomerProfileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hồ sơ cá nhân" Height="360" Width="460" WindowStartupLocation="CenterOwner"
+        WindowStyle="ToolWindow">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="140"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Họ tên" Grid.Row="0"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Margin="8,0,0,8" Text="{Binding CustomerFullName}"/>
+
+        <TextBlock Text="Email" Grid.Row="1"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Margin="8,0,0,8" Text="{Binding EmailAddress}"/>
+
+        <TextBlock Text="Điện thoại" Grid.Row="2"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Margin="8,0,0,8" Text="{Binding Telephone}"/>
+
+        <TextBlock Text="Sinh nhật" Grid.Row="3"/>
+        <DatePicker Grid.Row="3" Grid.Column="1" Margin="8,0,0,8" SelectedDate="{Binding CustomerBirthday}"/>
+
+        <TextBlock Text="Mật khẩu" Grid.Row="4"/>
+        <PasswordBox x:Name="Pwd" Grid.Row="4" Grid.Column="1" Margin="8,0,0,8"/>
+
+        <StackPanel Grid.Row="5" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Lưu" Width="80" Margin="0,0,8,0" Click="OnSave"/>
+            <Button Content="Đóng" Width="80" Click="OnClose"/>
+        </StackPanel>
+    </Grid>
+</Window>

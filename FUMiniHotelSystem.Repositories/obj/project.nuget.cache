@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "UwkXYdBBtTQ=",
+  "success": true,
+  "projectFilePath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dodin\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.20\\microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\dodin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.20\\microsoft.windowsdesktop.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\dodin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.20\\microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.Services.deps.json
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.Services.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.Services.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.Repositories.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.BusinessObjects.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\bin\Debug\net8.0\FUMiniHotelSystem.Repositories.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.csproj.AssemblyReference.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.AssemblyInfoInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.AssemblyInfo.cs
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.csproj.CoreCompileInputs.cache
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHo.DD22429F.Up2Date
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\refint\FUMiniHotelSystem.Services.dll
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\FUMiniHotelSystem.Services.pdb
+D:\Tài Liệu ĐH FPT (2023- 2027)\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\FUMiniHotelSystem\FUMiniHotelSystem.Services\obj\Debug\net8.0\ref\FUMiniHotelSystem.Services.dll

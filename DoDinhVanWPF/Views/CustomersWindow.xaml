@@ -1,0 +1,31 @@
+<Window x:Class="DoDinhVanWPF.Views.CustomersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:DoDinhVanWPF.ViewModels"
+        mc:Ignorable="d"
+        Title="Quản lý Khách hàng" Height="480" Width="800" WindowStartupLocation="CenterScreen">
+    <Window.DataContext>
+        <vm:CustomersViewModel/>
+    </Window.DataContext>
+    <DockPanel>
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Margin="8">
+            <TextBox Width="240" x:Name="txtSearch" Text="{Binding Keyword, UpdateSourceTrigger=PropertyChanged}"/>
+            <Button Content="Tìm" Margin="8,0,0,0" Width="80" Command="{Binding ReloadCommand}"/>
+            <Button Content="Thêm" Margin="8,0,0,0" Width="80" Click="OnAdd"/>
+            <Button Content="Sửa" Margin="8,0,0,0" Width="80" Click="OnEdit"/>
+            <Button Content="Xóa" Margin="8,0,0,0" Width="80" Click="OnDelete"/>
+        </StackPanel>
+        <DataGrid ItemsSource="{Binding Items}" SelectedItem="{Binding SelectedItem}" AutoGenerateColumns="False" Margin="8">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding CustomerID}" Width="60"/>
+                <DataGridTextColumn Header="Họ tên" Binding="{Binding CustomerFullName}" Width="*"/>
+                <DataGridTextColumn Header="Email" Binding="{Binding EmailAddress}" Width="*"/>
+                <DataGridTextColumn Header="Điện thoại" Binding="{Binding Telephone}" Width="120"/>
+                <DataGridTextColumn Header="Sinh nhật" Binding="{Binding CustomerBirthday, StringFormat=yyyy-MM-dd}" Width="120"/>
+                <DataGridTextColumn Header="Trạng thái" Binding="{Binding CustomerStatus}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Window>

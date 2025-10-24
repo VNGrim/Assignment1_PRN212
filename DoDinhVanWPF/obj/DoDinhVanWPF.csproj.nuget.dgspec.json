@@ -1,0 +1,342 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\DoDinhVanWPF\\DoDinhVanWPF.csproj": {}
+  },
+  "projects": {
+    "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\DoDinhVanWPF\\DoDinhVanWPF.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\DoDinhVanWPF\\DoDinhVanWPF.csproj",
+        "projectName": "DoDinhVanWPF",
+        "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\DoDinhVanWPF\\DoDinhVanWPF.csproj",
+        "packagesPath": "C:\\Users\\dodin\\.nuget\\packages\\",
+        "outputPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\DoDinhVanWPF\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dodin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj"
+              },
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj"
+              },
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\FUMiniHotelSystem.Services.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\FUMiniHotelSystem.Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.4.0, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj",
+        "projectName": "FUMiniHotelSystem.BusinessObjects",
+        "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj",
+        "packagesPath": "C:\\Users\\dodin\\.nuget\\packages\\",
+        "outputPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dodin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj",
+        "projectName": "FUMiniHotelSystem.Repositories",
+        "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj",
+        "packagesPath": "C:\\Users\\dodin\\.nuget\\packages\\",
+        "outputPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dodin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\FUMiniHotelSystem.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\FUMiniHotelSystem.Services.csproj",
+        "projectName": "FUMiniHotelSystem.Services",
+        "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\FUMiniHotelSystem.Services.csproj",
+        "packagesPath": "C:\\Users\\dodin\\.nuget\\packages\\",
+        "outputPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\dodin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.BusinessObjects\\FUMiniHotelSystem.BusinessObjects.csproj"
+              },
+              "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj": {
+                "projectPath": "D:\\Tài Liệu ĐH FPT (2023- 2027)\\PRN212_Basic_Cross_Platform_Application_Programming_With_Net\\FUMiniHotelSystem\\FUMiniHotelSystem.Repositories\\FUMiniHotelSystem.Repositories.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

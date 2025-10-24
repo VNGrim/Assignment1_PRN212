@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FUMiniHotelSystem.BusinessObjects\FUMiniHotelSystem.BusinessObjects.csproj" />
+    <ProjectReference Include="..\FUMiniHotelSystem.Repositories\FUMiniHotelSystem.Repositories.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
